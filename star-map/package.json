@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-star-map",
+  "version": "0.1.0",
+  "description": "Connect decorative fictional stars and count distinct lines; prevent duplicate connections and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "star-map.css",
+    "star-map.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "star-map"
+  }
+}
