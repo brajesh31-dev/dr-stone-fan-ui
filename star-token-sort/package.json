@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-star-token-sort",
+  "version": "0.1.0",
+  "description": "Sort fictional decorative star tokens by point count or color and filter a chosen color.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "star-token-sort.css",
+    "star-token-sort.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "star-token-sort"
+  }
+}
