@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-leaf-sort",
+  "version": "0.1.0",
+  "description": "Classify fictional illustrated leaf shapes by shape or size, filter the collection, and count matches. Not real plant identification.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "leaf-sort.css",
+    "leaf-sort.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "leaf-sort"
+  }
+}
