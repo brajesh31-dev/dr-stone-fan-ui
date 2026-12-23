@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-stone-colors",
+  "version": "0.1.0",
+  "description": "Count fictional illustrated stones by three color groups and display live proportions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "stone-colors.css",
+    "stone-colors.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "stone-colors"
+  }
+}
