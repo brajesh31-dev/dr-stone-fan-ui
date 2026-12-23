@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-field-observations",
+  "version": "0.1.0",
+  "description": "Choose illustrated fictional leaf-shape observation cards, record counts by sample plot, filter the notebook and derive a live count chart. Undo each entry.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "field-observations.css",
+    "field-observations.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "field-observations"
+  }
+}
