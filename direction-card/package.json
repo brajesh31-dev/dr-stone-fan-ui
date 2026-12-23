@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-direction-card",
+  "version": "0.1.0",
+  "description": "Rotate a decorative compass arrow for invented direction observations; record the current directional label.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "direction-card.css",
+    "direction-card.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "direction-card"
+  }
+}
