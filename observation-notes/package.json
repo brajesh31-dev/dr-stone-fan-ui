@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-observation-notes",
+  "version": "0.1.0",
+  "description": "Create fictional field observation notes, list them in order and export a local text copy.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "observation-notes.css",
+    "observation-notes.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "observation-notes"
+  }
+}
