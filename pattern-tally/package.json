@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-pattern-tally",
+  "version": "0.1.0",
+  "description": "Compare repeated fictional leaf shapes in a displayed sample, count each category and reset.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "pattern-tally.css",
+    "pattern-tally.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "pattern-tally"
+  }
+}
