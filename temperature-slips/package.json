@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-temperature-slips",
+  "version": "0.1.0",
+  "description": "Sort invented daily temperature numbers and calculate minimum, maximum and range.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "temperature-slips.css",
+    "temperature-slips.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "temperature-slips"
+  }
+}
