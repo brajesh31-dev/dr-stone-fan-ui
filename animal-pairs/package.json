@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-animal-pairs",
+  "version": "0.1.0",
+  "description": "Reveal fictional animal silhouette cards to match pairs, hide unmatched cards and restart.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "animal-pairs.css",
+    "animal-pairs.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "animal-pairs"
+  }
+}
