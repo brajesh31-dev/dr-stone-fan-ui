@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-pattern-tiles",
+  "version": "0.1.0",
+  "description": "Place decorative shape tiles into a board to match a reference pattern and undo placements.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "pattern-tiles.css",
+    "pattern-tiles.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "pattern-tiles"
+  }
+}
