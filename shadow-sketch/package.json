@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-shadow-sketch",
+  "version": "0.1.0",
+  "description": "Compare three invented drawn shadow lengths, display a bar chart and calculate the longest and shortest samples. No real outdoor measurement guidance.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "shadow-sketch.css",
+    "shadow-sketch.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "shadow-sketch"
+  }
+}
