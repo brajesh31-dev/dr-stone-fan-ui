@@ -1,0 +1,3 @@
+# Dr. Stone: Science Future visual language
+
+Moss green, natural paper, terracotta and hand-inked rules form a field notebook of safe fictional observations. Each chapter includes original fan-inspired art and a live model; the first records illustrated fictional leaf shape categories with sample plot filters and derived count charts. All data is invented, no real plant identification, hazardous procedures, laboratory work, construction or practical survival advice. Reversible actions, keyboard-operable controls, safe text rendering, no external requests and responsive layouts support 930, 390 and 320 px widths. Local exports are user-triggered.
