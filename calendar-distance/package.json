@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-calendar-distance",
+  "version": "0.1.0",
+  "description": "Compare two fictional field journal dates and calculate elapsed days, including leap years.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "calendar-distance.css",
+    "calendar-distance.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "calendar-distance"
+  }
+}
