@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-moon-cards",
+  "version": "0.1.0",
+  "description": "Explore a decorative eight-step moon illustration sequence, select a phase and move forwards or backwards.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "moon-cards.css",
+    "moon-cards.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "moon-cards"
+  }
+}
