@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-flower-counts",
+  "version": "0.1.0",
+  "description": "Record invented flower counts across sample plots, calculate a total and average and undo the last observation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "flower-counts.css",
+    "flower-counts.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "flower-counts"
+  }
+}
