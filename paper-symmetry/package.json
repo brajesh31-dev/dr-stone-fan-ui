@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-paper-symmetry",
+  "version": "0.1.0",
+  "description": "Draw a fictional paper-grid symmetry study with optional horizontal reflection and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-symmetry.css",
+    "paper-symmetry.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "paper-symmetry"
+  }
+}
