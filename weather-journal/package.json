@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-weather-journal",
+  "version": "0.1.0",
+  "description": "Record fictional daily weather observations, count categories and remove entries.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "weather-journal.css",
+    "weather-journal.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "weather-journal"
+  }
+}
