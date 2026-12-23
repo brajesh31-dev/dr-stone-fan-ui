@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-study-board",
+  "version": "0.1.0",
+  "description": "Move fictional nonhazardous classroom research tasks through planned, drawing and finished stages; undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "study-board.css",
+    "study-board.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "study-board"
+  }
+}
