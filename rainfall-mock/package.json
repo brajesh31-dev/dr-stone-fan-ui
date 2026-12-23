@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-rainfall-mock",
+  "version": "0.1.0",
+  "description": "Enter invented rainfall amounts for four days and calculate their total and average; no real weather or safety guidance.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "rainfall-mock.css",
+    "rainfall-mock.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "rainfall-mock"
+  }
+}
