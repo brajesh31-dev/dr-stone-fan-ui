@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/drstone-daylight-cards",
+  "version": "0.1.0",
+  "description": "Compare two fictional sunrise/sunset times and compute the length of the mock daylight interval.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "daylight-cards.css",
+    "daylight-cards.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/dr-stone-fan-ui.git",
+    "directory": "daylight-cards"
+  }
+}
