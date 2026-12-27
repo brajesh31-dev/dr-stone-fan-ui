@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "component": "weather-journal",
+  "scenario": "Source-specific Weather Journal native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 DAYS"
+    },
+    {
+      "kind": "count",
+      "selector": "#days .card",
+      "expected": 0
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#record"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 DAYS"
+        },
+        {
+          "kind": "text",
+          "selector": "#days .card strong",
+          "expected": "Monday \u00b7 \u2600 Sunny"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#day",
+        "value": "Tuesday"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 DAYS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#weather",
+        "value": "Cloudy"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 DAYS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#record"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 DAYS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#day",
+        "value": "Monday"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 DAYS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#weather",
+        "value": "Rainy"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 DAYS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#record"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 DAYS"
+        },
+        {
+          "kind": "text",
+          "selector": "#days .card:first-child strong",
+          "expected": "Monday \u00b7 \u2602 Rainy"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#days .card:nth-child(2) button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 DAYS"
+        }
+      ]
+    }
+  ]
+}
