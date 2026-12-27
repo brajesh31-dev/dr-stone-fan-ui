@@ -1,0 +1,1190 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "repo": "brajesh31-dev/dr-stone-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "9b9ed3b26952d3532c2aeb0f4b50749c3b15d35395e241c47398b5f2b4f79c7f",
+  "umbrellaBaseName": "dr-stone-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "field-observations",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/field-observations.webp. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "field-observations/field-observations.js": "58bdd7d860daaad3af2eb27bbdd84e4d2a9cfea682f48fe8f84cafb5ceed2000",
+        "field-observations/field-observations.css": "0b562eecf8be13cfe5949947a87e99b5c44ba6dd8052f09137093547c9118c90"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "animal-pairs",
+      "baseName": "drstone-animal-pairs",
+      "description": "Reveal fictional animal silhouette cards to match pairs, hide unmatched cards and restart.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pairs",
+          "element": "div"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "animal-pairs/animal-pairs.js": "86a51571d3d5ecbe06289078cf3db19e9abff3cf10f90ce6eafec0837319b9fd",
+        "animal-pairs/animal-pairs.css": "6c491c55beab0280659524ace77a56aec97762e23bf4531c495bcd53e6ddeabd"
+      }
+    },
+    {
+      "slug": "calendar-distance",
+      "baseName": "drstone-calendar-distance",
+      "description": "Compare two fictional field journal dates and calculate elapsed days, including leap years.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "days",
+          "element": "p"
+        },
+        {
+          "id": "weeks",
+          "element": "p"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-20"
+        },
+        {
+          "id": "end",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-25"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "calendar-distance/calendar-distance.js": "f8d0a7b1027ac7d3844555cceb0afee01dbfb5a76d6661ea6eb117e407252018",
+        "calendar-distance/calendar-distance.css": "7b0332e440a32e3c03d1d037ff47032a0c1dadead52b8e0189ec0fcd39b57402"
+      }
+    },
+    {
+      "slug": "cloud-tally",
+      "baseName": "drstone-cloud-tally",
+      "description": "Tally fictional cloud illustration categories and show each count proportion with undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "clouds",
+          "element": "div"
+        },
+        {
+          "id": "category",
+          "element": "select",
+          "options": [
+            {
+              "value": "Round"
+            },
+            {
+              "value": "Layered"
+            },
+            {
+              "value": "Wispy"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "cloud-tally/cloud-tally.js": "63e96780c601ed9da5bed7989057069814d0214c1248d7bbb5ba264fe8111e7c",
+        "cloud-tally/cloud-tally.css": "f0ef66815d39fceae0c7cb030ce18e01cda5ab19ab5d0ff496999b281444cbe8"
+      }
+    },
+    {
+      "slug": "constellation-art",
+      "baseName": "drstone-constellation-art",
+      "description": "Generate a purely decorative symmetrical star motif using adjustable radius and count.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "art",
+          "element": "svg",
+          "viewbox": "0 0 260 260",
+          "aria-label": "Decorative star motif"
+        },
+        {
+          "id": "points",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "4",
+          "max": "16"
+        },
+        {
+          "id": "radius",
+          "element": "input",
+          "type": "range",
+          "value": "50",
+          "min": "20",
+          "max": "90"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "constellation-art/constellation-art.js": "1563646674068a66620c262f389011408269bf324fd37f28d2c625fbe40e402d",
+        "constellation-art/constellation-art.css": "f0ef66815d39fceae0c7cb030ce18e01cda5ab19ab5d0ff496999b281444cbe8"
+      }
+    },
+    {
+      "slug": "daylight-cards",
+      "baseName": "drstone-daylight-cards",
+      "description": "Compare two fictional sunrise/sunset times and compute the length of the mock daylight interval.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "duration",
+          "element": "p"
+        },
+        {
+          "id": "light",
+          "element": "span"
+        },
+        {
+          "id": "rise",
+          "element": "input",
+          "type": "time",
+          "value": "06:30"
+        },
+        {
+          "id": "set",
+          "element": "input",
+          "type": "time",
+          "value": "18:15"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "daylight-cards/daylight-cards.js": "8c73d7cd599689289bc852949a86bca04b528634d7b556161b070810ade63b80",
+        "daylight-cards/daylight-cards.css": "e6c0a424edbaf2e77838d2b3a4423289140b0707898e86d404888c278ea8ef99"
+      }
+    },
+    {
+      "slug": "direction-card",
+      "baseName": "drstone-direction-card",
+      "description": "Rotate a decorative compass arrow for invented direction observations; record the current directional label.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "compass",
+          "element": "svg",
+          "viewbox": "0 0 240 240",
+          "aria-label": "Decorative direction diagram"
+        },
+        {
+          "id": "direction",
+          "element": "p"
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "359"
+        },
+        {
+          "id": "record",
+          "element": "button"
+        },
+        {
+          "id": "log",
+          "element": "div"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "direction-card/direction-card.js": "330d1c05ea70e7fc81292a685dd4907a3b734aa20ef6dbe4c9912e6332e5a960",
+        "direction-card/direction-card.css": "7b0332e440a32e3c03d1d037ff47032a0c1dadead52b8e0189ec0fcd39b57402"
+      }
+    },
+    {
+      "slug": "flower-counts",
+      "baseName": "drstone-flower-counts",
+      "description": "Record invented flower counts across sample plots, calculate a total and average and undo the last observation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "plots",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "p"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Meadow",
+          "maxlength": "30"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "number",
+          "value": "7",
+          "min": "0",
+          "max": "50"
+        },
+        {
+          "id": "record",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "flower-counts/flower-counts.js": "0a032347928c7c1c78e05fabf6c5e4547e96bacca1ccb91def9f246d615aff27",
+        "flower-counts/flower-counts.css": "6c23b730f2cf3677421581fa9ad343c9675df7ad9738ea0107adf9bb0bacbce9"
+      }
+    },
+    {
+      "slug": "leaf-sort",
+      "baseName": "drstone-leaf-sort",
+      "description": "Classify fictional illustrated leaf shapes by shape or size, filter the collection, and count matches. Not real plant identification.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "leaves",
+          "element": "div"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Round"
+            },
+            {
+              "value": "Heart"
+            },
+            {
+              "value": "Fern"
+            }
+          ]
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "name"
+            },
+            {
+              "value": "size"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "leaf-sort/leaf-sort.js": "af580496bd9d802837bef72139a4798d55009a76415800839ff785a290761506",
+        "leaf-sort/leaf-sort.css": "f0ef66815d39fceae0c7cb030ce18e01cda5ab19ab5d0ff496999b281444cbe8"
+      }
+    },
+    {
+      "slug": "moon-cards",
+      "baseName": "drstone-moon-cards",
+      "description": "Explore a decorative eight-step moon illustration sequence, select a phase and move forwards or backwards.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "moon",
+          "element": "div"
+        },
+        {
+          "id": "phase",
+          "element": "p"
+        },
+        {
+          "id": "select",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            },
+            {
+              "value": "5"
+            },
+            {
+              "value": "6"
+            },
+            {
+              "value": "7"
+            }
+          ]
+        },
+        {
+          "id": "prev",
+          "element": "button"
+        },
+        {
+          "id": "next",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "moon-cards/moon-cards.js": "680b602c3cf08363746b7e4779ca57c2cb9baead28d689a5dee03aedf846e920",
+        "moon-cards/moon-cards.css": "edb2462a247204a5483f4f479f1ded00801eea1410cb588922c6420606df99b5"
+      }
+    },
+    {
+      "slug": "notebook-sequence",
+      "baseName": "drstone-notebook-sequence",
+      "description": "Reorder four fictional observation-caption cards into a notebook sequence and check the result.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sequence",
+          "element": "div"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "notebook-sequence/notebook-sequence.js": "e8cc2fdb541b632a7c72a8a388ee821aa7d8e51453bb3db3074251477a661772",
+        "notebook-sequence/notebook-sequence.css": "f3324fe7076b0e446d987d7800f142e0078bfaac29c722fcbfe495e0de7acbee"
+      }
+    },
+    {
+      "slug": "number-cards",
+      "baseName": "drstone-number-cards",
+      "description": "Add fictional arithmetic values, calculate sum and mean, and undo the last value.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "numbers",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "p"
+        },
+        {
+          "id": "value",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "number-cards/number-cards.js": "f98ec3035e855a4d881c4678ee067b489dcac8b6d592f2bddc301bd082bebd23",
+        "number-cards/number-cards.css": "f3324fe7076b0e446d987d7800f142e0078bfaac29c722fcbfe495e0de7acbee"
+      }
+    },
+    {
+      "slug": "observation-notes",
+      "baseName": "drstone-observation-notes",
+      "description": "Create fictional field observation notes, list them in order and export a local text copy.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notes",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Meadow sketch",
+          "maxlength": "45"
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "maxlength": "200",
+          "value": "Three round leaf shapes were drawn."
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "observation-notes/observation-notes.js": "16782ffa8a90d479b165a1a82ce59aeff8cd34b51d07daa4b61b9f1d0fe641e8",
+        "observation-notes/observation-notes.css": "9c76dd6a094b2381f190115d9e77a3a34dc0cbf724061e58d25666fb1e396aa8"
+      }
+    },
+    {
+      "slug": "paper-ruler",
+      "baseName": "drstone-paper-ruler",
+      "description": "Compare two fictional paper-ruler marker positions and calculate their absolute difference.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ruler",
+          "element": "svg",
+          "viewbox": "0 0 300 100",
+          "aria-label": "Decorative paper ruler"
+        },
+        {
+          "id": "difference",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "15",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-ruler/paper-ruler.js": "f11ca56ba07815fe2223e5173e8a7b7edfba8f502ef20e0a0e0e124fb801b9b3",
+        "paper-ruler/paper-ruler.css": "7b0332e440a32e3c03d1d037ff47032a0c1dadead52b8e0189ec0fcd39b57402"
+      }
+    },
+    {
+      "slug": "paper-symmetry",
+      "baseName": "drstone-paper-symmetry",
+      "description": "Draw a fictional paper-grid symmetry study with optional horizontal reflection and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "paper",
+          "element": "div"
+        },
+        {
+          "id": "shade",
+          "element": "select",
+          "options": [
+            {
+              "value": "#587951"
+            },
+            {
+              "value": "#a65c41"
+            },
+            {
+              "value": "#c4a467"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-symmetry/paper-symmetry.js": "daa9a4fad94d09615bab00870777c470cdd63afd978e3b64215bab9b20ecb59c",
+        "paper-symmetry/paper-symmetry.css": "5ded4266144fc985c723dc8ee3e4adc59700c8acbbb2ba3f3b13f7da4608b0d9"
+      }
+    },
+    {
+      "slug": "pattern-tally",
+      "baseName": "drstone-pattern-tally",
+      "description": "Compare repeated fictional leaf shapes in a displayed sample, count each category and reset.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sample",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "12",
+          "min": "4",
+          "max": "24"
+        },
+        {
+          "id": "pattern",
+          "element": "select",
+          "options": [
+            {
+              "value": "a"
+            },
+            {
+              "value": "b"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pattern-tally/pattern-tally.js": "daa760db6f41cc9c963cb145f6518767afd07bffbee56526981959f47a9a758c",
+        "pattern-tally/pattern-tally.css": "c314de68670d6916c21aed2e8a7c5d048a0b6f0eebefc01bb0ad2940a047e301"
+      }
+    },
+    {
+      "slug": "pattern-tiles",
+      "baseName": "drstone-pattern-tiles",
+      "description": "Place decorative shape tiles into a board to match a reference pattern and undo placements.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "target",
+          "element": "div"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "tile",
+          "element": "select",
+          "options": [
+            {
+              "value": "●"
+            },
+            {
+              "value": "◆"
+            },
+            {
+              "value": "▲"
+            }
+          ]
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pattern-tiles/pattern-tiles.js": "01587bd7d9008f0de24dec21e763c697bf9ae1bcbc1d9b708e1048664936d7d5",
+        "pattern-tiles/pattern-tiles.css": "e82e8dc4432b4346e21781cc1df2355374f3fa28e8d4b830570e30f372278d55"
+      }
+    },
+    {
+      "slug": "rainfall-mock",
+      "baseName": "drstone-rainfall-mock",
+      "description": "Enter invented rainfall amounts for four days and calculate their total and average; no real weather or safety guidance.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bars",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "d",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "rainfall-mock/rainfall-mock.js": "21706d833ef1aaae1df3d6e2c88f762a4c4093bbef113ea6409fcfd768562535",
+        "rainfall-mock/rainfall-mock.css": "f3324fe7076b0e446d987d7800f142e0078bfaac29c722fcbfe495e0de7acbee"
+      }
+    },
+    {
+      "slug": "shadow-sketch",
+      "baseName": "drstone-shadow-sketch",
+      "description": "Compare three invented drawn shadow lengths, display a bar chart and calculate the longest and shortest samples. No real outdoor measurement guidance.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "shadows",
+          "element": "div"
+        },
+        {
+          "id": "difference",
+          "element": "p"
+        },
+        {
+          "id": "morning",
+          "element": "input",
+          "type": "range",
+          "value": "12",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "midday",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "evening",
+          "element": "input",
+          "type": "range",
+          "value": "15",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "shadow-sketch/shadow-sketch.js": "08d6c2617e5abeca47ca4a6a6b5a7f832275dcbea5513ec31fa13fd356fad1c9",
+        "shadow-sketch/shadow-sketch.css": "6c23b730f2cf3677421581fa9ad343c9675df7ad9738ea0107adf9bb0bacbce9"
+      }
+    },
+    {
+      "slug": "star-map",
+      "baseName": "drstone-star-map",
+      "description": "Connect decorative fictional stars and count distinct lines; prevent duplicate connections and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sky",
+          "element": "svg",
+          "viewbox": "0 0 280 200",
+          "aria-label": "Decorative fictional stars"
+        },
+        {
+          "id": "from",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            },
+            {
+              "value": "5"
+            }
+          ]
+        },
+        {
+          "id": "to",
+          "element": "select",
+          "options": [
+            {
+              "value": "2"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            },
+            {
+              "value": "5"
+            }
+          ]
+        },
+        {
+          "id": "connect",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-map/star-map.js": "59d20a567e5c9e9291c449c2647400bd72de78e9709f7020827a1f90f6c398ea",
+        "star-map/star-map.css": "ca589b2a1cc365e099ea7f5bef95feb7e6d9c3de381039ce65f84eff76daf6b2"
+      }
+    },
+    {
+      "slug": "star-token-sort",
+      "baseName": "drstone-star-token-sort",
+      "description": "Sort fictional decorative star tokens by point count or color and filter a chosen color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tokens",
+          "element": "div"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Gold"
+            },
+            {
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "name"
+            },
+            {
+              "value": "points"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-token-sort/star-token-sort.js": "93296e5380c878d1202c644f4862b5c0cf0d18698e85370ed76d025edd55dcf9",
+        "star-token-sort/star-token-sort.css": "6c23b730f2cf3677421581fa9ad343c9675df7ad9738ea0107adf9bb0bacbce9"
+      }
+    },
+    {
+      "slug": "stone-colors",
+      "baseName": "drstone-stone-colors",
+      "description": "Count fictional illustrated stones by three color groups and display live proportions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stones",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "p"
+        },
+        {
+          "id": "gray",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "0",
+          "max": "10"
+        },
+        {
+          "id": "ochre",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "0",
+          "max": "10"
+        },
+        {
+          "id": "green",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "0",
+          "max": "10"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "stone-colors/stone-colors.js": "0c839305bf27f53043c831401be548c4806123bb6e70dad623378a61a50a8b57",
+        "stone-colors/stone-colors.css": "d2f3bf9a4fb7079d7de9803c2a0541d6ed4778440c38b8e5efc7695b51e4f12a"
+      }
+    },
+    {
+      "slug": "study-board",
+      "baseName": "drstone-study-board",
+      "description": "Move fictional nonhazardous classroom research tasks through planned, drawing and finished stages; undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "study-board/study-board.js": "eaeec1eac1076a9a45ddf5ea00295a6da0f16507f78ce8ac6a8a73f11dbe38cd",
+        "study-board/study-board.css": "ac3ed3d2529cc212f7e582d571421936788e1f72523462933bc66c8c6bbe3c1c"
+      }
+    },
+    {
+      "slug": "temperature-slips",
+      "baseName": "drstone-temperature-slips",
+      "description": "Sort invented daily temperature numbers and calculate minimum, maximum and range.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "slips",
+          "element": "div"
+        },
+        {
+          "id": "range",
+          "element": "p"
+        },
+        {
+          "id": "reading",
+          "element": "input",
+          "type": "number",
+          "value": "18",
+          "min": "-20",
+          "max": "50"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "temperature-slips/temperature-slips.js": "a24560b0111d280c1ed5c86ecb080f3915c040560fa5e92d7c05e4ee45f5b234",
+        "temperature-slips/temperature-slips.css": "6c23b730f2cf3677421581fa9ad343c9675df7ad9738ea0107adf9bb0bacbce9"
+      }
+    },
+    {
+      "slug": "weather-journal",
+      "baseName": "drstone-weather-journal",
+      "description": "Record fictional daily weather observations, count categories and remove entries.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "days",
+          "element": "div"
+        },
+        {
+          "id": "day",
+          "element": "select",
+          "options": [
+            {
+              "value": "Monday"
+            },
+            {
+              "value": "Tuesday"
+            },
+            {
+              "value": "Wednesday"
+            },
+            {
+              "value": "Thursday"
+            },
+            {
+              "value": "Friday"
+            }
+          ]
+        },
+        {
+          "id": "weather",
+          "element": "select",
+          "options": [
+            {
+              "value": "Sunny"
+            },
+            {
+              "value": "Cloudy"
+            },
+            {
+              "value": "Rainy"
+            }
+          ]
+        },
+        {
+          "id": "record",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "weather-journal/weather-journal.js": "9d05a13b8cbdbcb45ce194ea060cd4ee3736fa37f580fcc76c6bcf014023afa7",
+        "weather-journal/weather-journal.css": "6c23b730f2cf3677421581fa9ad343c9675df7ad9738ea0107adf9bb0bacbce9"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Generated docs cover harmless fictional notebook models and manually entered mock measurements only; no real navigation, astronomy/weather predictions, medical/chemical or harmful scientific procedures. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
