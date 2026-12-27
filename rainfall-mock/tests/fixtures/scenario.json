@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "component": "rainfall-mock",
+  "scenario": "Source-specific Rainfall Mock native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#total",
+      "expected": "20 total \u00b7 5.0 average"
+    },
+    {
+      "kind": "count",
+      "selector": "#bars progress",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "25 total \u00b7 6.3 average"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "17 total \u00b7 4.3 average"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "14 total \u00b7 3.5 average"
+        }
+      ]
+    }
+  ]
+}
