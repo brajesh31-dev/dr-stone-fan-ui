@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "component": "direction-card",
+  "scenario": "Angle changes decorative SVG arrow and fictional nearest eight-way label by rounded index. Record appends current text; duplicates allowed, no undo/export. No real compass, navigation or magnetic data.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#direction",
+      "expected": "N · 0°"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "90"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#direction",
+          "expected": "E · 90°"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#record"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#direction",
+          "expected": "E · 90°"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "180"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#direction",
+          "expected": "S · 180°"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
