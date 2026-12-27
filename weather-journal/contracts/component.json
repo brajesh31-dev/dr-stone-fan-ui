@@ -1,0 +1,86 @@
+{
+  "component": "weather-journal",
+  "baseline": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "package": "@brajesh31-dev/drstone-weather-journal",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "day": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Monday",
+          "label": "Monday"
+        },
+        {
+          "value": "Tuesday",
+          "label": "Tuesday"
+        },
+        {
+          "value": "Wednesday",
+          "label": "Wednesday"
+        },
+        {
+          "value": "Thursday",
+          "label": "Thursday"
+        },
+        {
+          "value": "Friday",
+          "label": "Friday"
+        }
+      ]
+    },
+    "weather": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Sunny",
+          "label": "Sunny"
+        },
+        {
+          "value": "Cloudy",
+          "label": "Cloudy"
+        },
+        {
+          "value": "Rainy",
+          "label": "Rainy"
+        }
+      ]
+    },
+    "record": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "days": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "day": "read selected fictional day on Record",
+    "weather": "read selected decorative category on Record",
+    "record": "click: assign day key"
+  },
+  "runtime": "weather-journal.js",
+  "illustration": "assets/weather-journal.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
