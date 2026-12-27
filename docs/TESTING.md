@@ -34,3 +34,7 @@ See [worked chapter examples](../README.md#worked-chapter-examples). Use only fi
 ## Verification reporting
 
 Historical Pages run 51374105425 verified/deployed predecessor 2615dfc; historical CodeQL setup had JavaScript/TypeScript coverage gap. These are not current results. Distinguish managed browser download, actual source and installed browser, static checks, offline archive, hosted Pages, security alert/advisory scan and registry visibility. Record source SHA, actual browser/tool version, tested command, count, result, date and unverified conditions. Do not claim accessibility certification. See [Accessibility](ACCESSIBILITY.md) and [Release](RELEASE.md).
+
+## Recorded CI evidence
+
+[Source contracts](https://github.com/brajesh31-dev/dr-stone-fan-ui/actions/runs/52053966139): 75 browser cases, 312 actions, 483 assertions and strict TypeScript declarations. [Installed archives](https://github.com/brajesh31-dev/dr-stone-fan-ui/actions/runs/52053966195): 144 browser cases across individual and umbrella, 288 actual response-byte checks. [Pages](https://github.com/brajesh31-dev/dr-stone-fan-ui/actions/runs/52053966147) and [full CodeQL setup](https://github.com/brajesh31-dev/dr-stone-fan-ui/actions/runs/52054094069) passed.
