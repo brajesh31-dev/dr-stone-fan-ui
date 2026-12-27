@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "component": "field-observations",
+  "baselineCommit": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "source": {
+    "entry": "index.html",
+    "script": "field-observations.js",
+    "style": "field-observations.css",
+    "art": "assets/field-observations.webp",
+    "sha256": {
+      "index.html": "b60ec60fa311814f17fb48130a8d1ea056635748956af66dc030876d74c3155a",
+      "field-observations.js": "58bdd7d860daaad3af2eb27bbdd84e4d2a9cfea682f48fe8f84cafb5ceed2000",
+      "field-observations.css": "0b562eecf8be13cfe5949947a87e99b5c44ba6dd8052f09137093547c9118c90",
+      "assets/field-observations.webp": "764a26b85631b4c1b504ae37ad7f5f915e3f40e9d562ae24d8f2160c5fc71182"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/drstone-field-observations",
+    "version": "0.1.0",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#specimens",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "specimens",
+        "class": "specimens"
+      }
+    },
+    {
+      "selector": "#plot",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "plot"
+      }
+    },
+    {
+      "selector": "#count",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "count",
+        "type": "number",
+        "min": "1",
+        "max": "20",
+        "value": "3"
+      }
+    },
+    {
+      "selector": "#record",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "record"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#filter",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "filter"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#entries",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "entries",
+        "class": "entries"
+      }
+    },
+    {
+      "selector": "#chart",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "chart",
+        "class": "chart"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Choose invented shape button, sample plot, integer count 1–20; Record appends, filter derives visible chart totals and entry count, Undo pops latest global entry even hidden. Invalid count rejected. Round shares may not sum exactly 100. Fixed CSS sprite held source-only; no actual plant identification or field instructions."
+}
