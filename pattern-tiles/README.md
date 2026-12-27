@@ -1,5 +1,23 @@
 # Pattern Tiles
 
+![Original fan-inspired decorative folio illustration](assets/pattern-tiles.webp)
+
 Place decorative shape tiles into a board to match a reference pattern and undo placements.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional nonhazardous observation only.
+[Usage](docs/usage.md) · [Native API](API.md) · [State and data](docs/data-contract.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md) · [Design tokens](docs/design-tokens.md) · [Troubleshooting](docs/troubleshooting.md)
+
+## Implemented model
+
+Fixed six-symbol target circle diamond triangle repeated twice. Private six slots start empty; selected symbol is assigned on tile activation. Summary counts exact index matches. Every tile activation pushes prior array even for no-op. Undo restores preceding edit; Reset clears slots and history, with selected symbol unchanged.
+
+## Worked interaction
+
+Activate tile1 with circle, get1/6 correct. Select diamond then tile2, get2/6. Undo returns1/6. Reset gives0/6 and disables Undo. No random target or external puzzle service.
+
+## Integration and rights
+
+Serve the [standalone page](index.html) with the exact [script](pattern-tiles.js), [stylesheet](pattern-tiles.css) and its source illustration path. This is a fictional independent notebook observation interface, not an official product, real service, scientific calibration, weather forecast or navigation tool. Original software and illustration rights remain distinct. No personal data, network requests or durable storage are required for the original interaction. The module is a browser IIFE with document-wide selectors; no exported class, mount API, custom event or event.detail contract exists. MIT is for original code only ([LICENSE](LICENSE)). Source version and reserved package identity: `@brajesh31-dev/drstone-pattern-tiles@0.1.0`. A separately reviewed code-only v0.1.0 candidate preserves original JS/CSS; the illustrated HTML, artwork, neutral SVG and source documentation/examples are excluded. New type-only selector documentation is not automatically shipped. Public npm submission remains deferred; no publication asserted.
+
+## Verification
+
+[Native contract](contracts/component.json), [type-only selectors](types/component.d.ts), [source-derived scenario](tests/fixtures/scenario.json) and [static test](tests/contract.test.cjs) accompany the original runtime. Static syntax and contract checks are not proof of browser behavior, contrast, accessibility or deployed status. The fixture describes expected actual native actions; browser installation/interaction checks are independent. No original source, artwork or export changed.
