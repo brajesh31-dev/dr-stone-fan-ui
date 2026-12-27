@@ -1,0 +1,100 @@
+{
+  "component": "star-map",
+  "baseline": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "package": "@brajesh31-dev/drstone-star-map",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "from": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        },
+        {
+          "value": "5",
+          "label": "5"
+        }
+      ]
+    },
+    "to": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        },
+        {
+          "value": "5",
+          "label": "5"
+        }
+      ]
+    },
+    "connect": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sky": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 280 200",
+        "aria-label": "Decorative fictional stars"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "from": "read point index on Connect",
+    "to": "read point index on Connect",
+    "connect": "click: append unique undirected pair",
+    "undo": "click: remove latest pair"
+  },
+  "runtime": "star-map.js",
+  "illustration": "assets/star-map.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
