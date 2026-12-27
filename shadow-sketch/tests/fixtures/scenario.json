@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "component": "shadow-sketch",
+  "scenario": "Source-specific Shadow Sketch native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#difference",
+      "expected": "11 unit range"
+    },
+    {
+      "kind": "count",
+      "selector": "#shadows progress",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#morning",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "11 unit range"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#midday",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "10 unit range"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#evening",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "0 unit range"
+        }
+      ]
+    }
+  ]
+}
