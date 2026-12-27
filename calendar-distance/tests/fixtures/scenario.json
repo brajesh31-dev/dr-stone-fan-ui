@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "calendar-distance",
+  "scenario": "UTC midnight parsing, signed day difference rounded, absolute magnitude with earlier/apart and quotient/remainder in weeks. Blank date shows Choose dates and clears weeks; equal dates zero apart. Only invented date arithmetic, no remote calendar/time-zone service.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#days",
+      "expected": "5 days apart"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#start",
+        "value": "2028-02-28"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#days",
+          "expected": "430 days earlier"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#end",
+        "value": "2028-03-01"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#days",
+          "expected": "2 days apart"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#end",
+        "value": "2028-02-27"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#days",
+          "expected": "1 days earlier"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
