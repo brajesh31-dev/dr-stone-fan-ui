@@ -68,7 +68,7 @@ The collection is an illustrated field notebook of small local UI exercises. A c
 | Local archive verification | 25 component packages and one umbrella |
 | Source manifest version | 0.1.0 |
 | Deployment | [Current illustrated Pages gallery](https://brajesh31-dev.github.io/dr-stone-fan-ui/) |
-| Distribution | 26 illustrated local archives; proposed v0.1.0 strict eligible 24 + umbrella, no new publication asserted |
+| Distribution | 26 illustrated local archives; verified v0.1.0 strict original-code 24 + umbrella on GitHub |
 
 The preserved historical verification revision is [2615dfc](https://github.com/brajesh31-dev/dr-stone-fan-ui/commit/2615dfca357bfc95d5426bc3943f5e99dce79bc5). Its [Pages workflow](https://github.com/brajesh31-dev/dr-stone-fan-ui/actions/runs/51374105425) passed verification and deployment. [Historical CodeQL Setup run 51499964175](https://github.com/brajesh31-dev/dr-stone-fan-ui/actions/runs/51499964175) succeeded overall but the JavaScript/TypeScript analysis job failed; Actions analysis and Adjust Configuration succeeded. That is a coverage gap, and not a successful JavaScript audit or proof of an actual vulnerability. Use the [security policy](SECURITY.md) for the limits and reporting route. The present source audit uses baseline 574d676b876aea3502c8b5fbae70b994b608395d; the historical results belong to the earlier revision. This documentation does not introduce a chapter or claim a new release.
 
@@ -243,7 +243,7 @@ TEST_ONLY=field-observations,weather-journal \
 
 Remove TEST_ONLY for full regression. [tools/test-components.cjs](tools/test-components.cjs) runs all 25 chapters at 930, 390 and 320 pixels, enables reduced motion at 320, decodes the existing illustration, checks initial horizontal overflow and exercises component interactions. It checks page errors and writes temporary screenshots. Observation Notes' current fixture verifies the download filename, not the entire downloaded text. [tools/test-gallery.cjs](tools/test-gallery.cjs) checks the same widths, all 25 cards and images, group/search filtering, embedded live Weather Journal and Field Observations state, iframe height and page/response errors. [tools/verify-all.cjs](tools/verify-all.cjs) fails when either suite fails.
 
-The archive verifier packs and installs all 26 local archives in isolated offline npm consumers. The existing workflow copies the files from the umbrella manifest, checks that the assembled artifact has 26 HTML entry points and 26 WebPs, then uploads and deploys on main only after verification. A pull request does not deploy. It does not publish a registry release. Do not infer current security conformance, official measurement accuracy, complete dependency audit, all post-action responsive behavior or cross-browser accessibility from these results.
+The archive verifier packs and installs all 26 local archives in isolated offline npm consumers. The current workflow assembles the artifact without source manifests/test dependencies, adds SEO metadata on generated HTML only, tests all 26 original illustrations and entry points, then deploys on main after verification. A pull request does not deploy. It does not publish a registry release. Do not infer current security conformance, official measurement accuracy, complete dependency audit, all post-action responsive behavior or cross-browser accessibility from these results.
 
 ## Safety, accessibility and privacy boundaries
 
@@ -255,11 +255,11 @@ Local inputs are not shared with a server by the demo. Observation Notes provide
 
 ## Distribution status
 
-The reviewed baseline had no releases or packages. The 26 original source manifests are to retain their identity/version and be guarded private against accidental registry publication. The source gallery continues to include original illustrated HTML and artwork; historical source archive verifier intentionally checks those assets. It is not the strict candidate gate.
+The reviewed baseline had no releases or packages. The 26 original source manifests retain their identity/version and are guarded private against accidental registry publication. The source gallery continues to include original illustrated HTML and artwork; historical source archive verifier intentionally checks those assets. It is not the strict candidate gate.
 
-A separate proposed v0.1.0 strict original-code distribution has 24 eligible controls plus one umbrella. Field Observations is entirely source-only because its CSS directly references a four-part WebP specimen illustration; deletion or replacement of that art reference would change the exact runtime. The other original generic JS/CSS pairs remain eligible subject to exact archive verification. No previous type declarations exist at the baseline; newly authored source documentation/type declarations stay outside the candidate runtime payload.
+The separate verified GitHub v0.1.0 strict original-code distribution has 24 eligible controls plus one umbrella. Field Observations is entirely source-only because its CSS directly references a four-part WebP specimen illustration; deletion or replacement of that art reference would change the exact runtime. The other original generic JS/CSS pairs passed exact archive verification. No previous type declarations exist at the baseline; newly authored source documentation/type declarations stay outside the candidate runtime payload.
 
-The proposed 25 identities per destination/scope across GitHub organization, personal npm and organization npm total 75 offline variants if actually built. Public npm staging is deferred. The umbrella candidate identity is @brajesh31-dev/dr-stone-fan-ui@0.1.0; individual candidate identities follow the source manifest namespace @brajesh31-dev/drstone-<slug>. These are proposed names, not availability claims. See [Package inventory](docs/PACKAGES.md).
+The 25 verified identities per destination/scope across GitHub organization, personal npm and organization npm total 75 offline verified variants. Public npm staging is deferred. The verified umbrella identity is @brajesh31-dev/dr-stone-fan-ui@0.1.0; individual verified GitHub identities follow the source manifest namespace @brajesh31-dev/drstone-<slug>. All 25 GitHub versions and named releases were verified individually. Public npm variants remain prepared only. See [Package inventory](docs/PACKAGES.md).
 
 A strict archive contains audited exact original JS/CSS and approved code-focused documentation, original MIT license and necessary package metadata only. No HTML, source art, neutral substitute art, example pages, named franchise data beyond required identity, audio/media, new source-side types or other protected material. Consumer provides compatible accessible markup and independent lawful presentation. Once a real verified archive exists, install the actual local tarball in a clean consumer:
 
@@ -287,7 +287,7 @@ The existing code uses document-level native input/click/change and IIFEs; do no
 |---|---|
 | [Architecture](docs/ARCHITECTURE.md) | Local state, independent document boundary, generic DOM integration |
 | [Installation](docs/INSTALLATION.md) | Original source or inspected local candidate, separate consumer markup |
-| [Package inventory](docs/PACKAGES.md) | 24 eligible and one held, strict payload and offline candidate scope |
+| [Package inventory](docs/PACKAGES.md) | 24 eligible and one held, strict payload and offline archive scope |
 | [Testing](docs/TESTING.md) | Source/browser evidence, installed runtime byte provenance and unverified boundaries |
 | [Accessibility](docs/ACCESSIBILITY.md) | Keyboard, focus, labels, summaries, motion and responsive assessment |
 | [Release](docs/RELEASE.md) | Exact-SHA gates, separate deployment/archive/registry verification and deferred npm staging |
@@ -309,3 +309,9 @@ The existing code uses document-level native input/click/change and IIFEs; do no
 ## Contribution and rights
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md), [DESIGN.md](DESIGN.md), [SECURITY.md](SECURITY.md) and the root [LICENSE](LICENSE). Submit changes that solve a real problem, preserve original descriptions and rights notices, and validate the actual interaction. This is an unofficial, non-endorsed fan project. MIT applies to original software only; fan artwork and underlying series, character and trademark rights remain separate. Do not copy official frames or substitute unverified material. No new art, real-world scientific procedure or outside data source is required to use these source examples. See [NOTICE](NOTICE.md), [Privacy](PRIVACY.md), and [Support](SUPPORT.md).
+
+## Verified release and archive inventory
+
+The [v0.1.0 distribution inventory](docs/STAGING-INVENTORY.md) records 25 verified public GitHub package versions and named prereleases with all 75 exact matching release attachments. 50 public npm scope-specific archive variants are prepared offline, not submitted. All 26 canonical Pages URLs, sitemap and robots.txt responded successfully.
+
+    npm install @brajesh31-dev/dr-stone-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
