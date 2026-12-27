@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "component": "paper-ruler",
+  "scenario": "Source-specific Paper Ruler native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#difference",
+      "expected": "11 mock units apart"
+    },
+    {
+      "kind": "count",
+      "selector": "#ruler line",
+      "expected": 23
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "18"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "3 mock units apart"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "12 mock units apart"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "0 mock units apart"
+        }
+      ]
+    }
+  ]
+}
