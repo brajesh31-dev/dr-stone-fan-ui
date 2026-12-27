@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/drstone-cloud-tally",
   "version": "0.1.0",
+  "private": true,
   "description": "Tally fictional cloud illustration categories and show each count proportion with undo.",
   "license": "MIT",
   "files": [
