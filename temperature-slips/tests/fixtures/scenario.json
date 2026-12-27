@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "component": "temperature-slips",
+  "scenario": "Source-specific Temperature Slips native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#range",
+      "expected": "Min 12 \u00b7 Max 24 \u00b7 Range 12"
+    },
+    {
+      "kind": "count",
+      "selector": "#slips .card",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#range",
+          "expected": "Min 12 \u00b7 Max 24 \u00b7 Range 12"
+        },
+        {
+          "kind": "count",
+          "selector": "#slips .card",
+          "expected": 4
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#reading",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#range",
+          "expected": "Min 12 \u00b7 Max 24 \u00b7 Range 12"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#range",
+          "expected": "Min 12 \u00b7 Max 30 \u00b7 Range 18"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#range",
+          "expected": "Min 12 \u00b7 Max 24 \u00b7 Range 12"
+        }
+      ]
+    }
+  ]
+}
