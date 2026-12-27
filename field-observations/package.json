@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/drstone-field-observations",
   "version": "0.1.0",
+  "private": true,
   "description": "Choose illustrated fictional leaf-shape observation cards, record counts by sample plot, filter the notebook and derive a live count chart. Undo each entry.",
   "license": "MIT",
   "files": [
