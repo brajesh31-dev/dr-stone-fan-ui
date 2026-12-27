@@ -1,0 +1,71 @@
+{
+  "component": "stone-colors",
+  "baseline": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "package": "@brajesh31-dev/drstone-stone-colors",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "gray": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "10",
+        "value": "3"
+      }
+    },
+    "ochre": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "10",
+        "value": "4"
+      }
+    },
+    "green": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "10",
+        "value": "2"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "stones": {
+      "tag": "div",
+      "attributes": {
+        "class": "stones"
+      }
+    },
+    "total": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "gray": "input: gray decorative count",
+    "ochre": "input: ochre decorative count",
+    "green": "input: green decorative count"
+  },
+  "runtime": "stone-colors.js",
+  "illustration": "assets/stone-colors.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
