@@ -1,0 +1,70 @@
+{
+  "component": "pattern-tiles",
+  "baseline": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "package": "@brajesh31-dev/drstone-pattern-tiles",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "tile": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "\u25cf",
+          "label": "\u25cf"
+        },
+        {
+          "value": "\u25c6",
+          "label": "\u25c6"
+        },
+        {
+          "value": "\u25b2",
+          "label": "\u25b2"
+        }
+      ]
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "target": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "board": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "tile": "read selected symbol on tile click",
+    "undo": "click: restore previous board snapshot",
+    "reset": "click: clear board/history"
+  },
+  "runtime": "pattern-tiles.js",
+  "illustration": "assets/pattern-tiles.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
