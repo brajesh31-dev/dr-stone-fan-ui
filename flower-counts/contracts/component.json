@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "component": "flower-counts",
+  "baselineCommit": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "source": {
+    "entry": "index.html",
+    "script": "flower-counts.js",
+    "style": "flower-counts.css",
+    "art": "assets/flower-counts.webp",
+    "sha256": {
+      "index.html": "71ce60c2d78ac9742cf413a42d1984751e5eb86ae80218a3d4ab0ad8d17bb32b",
+      "flower-counts.js": "0a032347928c7c1c78e05fabf6c5e4547e96bacca1ccb91def9f246d615aff27",
+      "flower-counts.css": "6c23b730f2cf3677421581fa9ad343c9675df7ad9738ea0107adf9bb0bacbce9",
+      "assets/flower-counts.webp": "f848a986c1d8868e6a92174eb8ea024672f66e5135e9a7e61398776695437bae"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/drstone-flower-counts",
+    "version": "0.1.0",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name",
+        "value": "Meadow",
+        "maxlength": "30"
+      }
+    },
+    {
+      "selector": "#count",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "count",
+        "type": "number",
+        "min": "0",
+        "max": "50",
+        "value": "7"
+      }
+    },
+    {
+      "selector": "#record",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "record"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#plots",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "plots",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#total",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "total",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Record trims name and accepts integer 0–50, appends duplicate names separately, derives sum/mean one decimal. Blank numeric value coerces zero; invalid silently ignored. Undo pops latest. No actual gardening, sampling or plant measurement instructions."
+}
