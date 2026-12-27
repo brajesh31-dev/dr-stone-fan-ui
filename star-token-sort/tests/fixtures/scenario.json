@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "component": "star-token-sort",
+  "scenario": "Source-specific Star Token Sort native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 TOKENS"
+    },
+    {
+      "kind": "count",
+      "selector": "#tokens .card",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "Gold"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 TOKENS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "points"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tokens .card:first-child",
+          "expected": "\u2726 North \u00b7 Gold \u00b7 5 points"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "Blue"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tokens .card:first-child",
+          "expected": "\u2726 East \u00b7 Blue \u00b7 4 points"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 TOKENS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "All"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 TOKENS"
+        }
+      ]
+    }
+  ]
+}
