@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/drstone-pattern-tiles",
   "version": "0.1.0",
+  "private": true,
   "description": "Place decorative shape tiles into a board to match a reference pattern and undo placements.",
   "license": "MIT",
   "files": [
