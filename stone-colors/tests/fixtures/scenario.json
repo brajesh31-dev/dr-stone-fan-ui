@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "component": "stone-colors",
+  "scenario": "Source-specific Stone Colors native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#total",
+      "expected": "9 illustrated stones"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "33% / 44% / 22%"
+    },
+    {
+      "kind": "count",
+      "selector": "#stones span",
+      "expected": 9
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#gray",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "10 illustrated stones"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "40% / 40% / 20%"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ochre",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "6 illustrated stones"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#green",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "100% / 0% / 0%"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#gray",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "0 illustrated stones"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0% / 0% / 0%"
+        }
+      ]
+    }
+  ]
+}
