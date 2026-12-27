@@ -81,3 +81,9 @@ Before requesting review:
 - For documentation, verify examples and commands against current source, not older package or release assumptions.
 
 A reviewer should check the real diff, test impact and authoring rights before accepting a contribution. If tests fail, diagnose the underlying defect rather than weakening a genuine assertion or skipping an unavailable gate. A successful test concerns the exact revision and configuration, not a guarantee of future behavior.
+
+## Strict candidate review
+
+Keep the illustrated source manifests private and original artwork unchanged. Proposed strict v0.1.0 has 24 eligible generic original JS/CSS pairs and an umbrella, with only approved code-focused docs/license/metadata. Exclude all HTML, art or neutral replacements, examples, named franchise data beyond package identity, new source-side types and media/audio. Field Observations is source-only because its CSS depends on the existing illustration; do not alter source for eligibility. Public npm staging remains deferred.
+
+For package work, distinguish historical illustrated local archive verification from strict archive validation and actual installed browser provenance. Use specific candidate identity, digest, exact original code byte comparison and no source runtime fallback. A source browser pass or offline archive alone does not establish package publication. For a proposed code change, test local boundary values and reversible state (e.g., a repeated decorative star segment should not duplicate, a rejected date/time should not pretend to calculate real-world observation). Keep all values synthetic and do not introduce real predictions, scientific procedures, harmful guidance or external actions. See [Package inventory](docs/PACKAGES.md) and [Testing](docs/TESTING.md).
