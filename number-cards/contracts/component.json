@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "component": "number-cards",
+  "baselineCommit": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "source": {
+    "entry": "index.html",
+    "script": "number-cards.js",
+    "style": "number-cards.css",
+    "art": "assets/number-cards.webp",
+    "sha256": {
+      "index.html": "88a1da9b479ec519083732f234a87b4052ed87403b1cf9b216146008671436b8",
+      "number-cards.js": "f98ec3035e855a4d881c4678ee067b489dcac8b6d592f2bddc301bd082bebd23",
+      "number-cards.css": "f3324fe7076b0e446d987d7800f142e0078bfaac29c722fcbfe495e0de7acbee",
+      "assets/number-cards.webp": "e583c4cc537fa6a116811e05d04d67a0a62906a28488cade3b03453b78a56298"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/drstone-number-cards",
+    "version": "0.1.0",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#value",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "value",
+        "type": "number",
+        "min": "0",
+        "max": "100",
+        "value": "12"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#numbers",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "numbers",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#total",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "total",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Add coerces Number and accepts finite 0–100 inclusive, no integer check. Blank coerces zero, decimal accepted, invalid ignored. Sum uses JS arithmetic, mean one decimal; Undo pops latest. No scientific measurement or inference."
+}
