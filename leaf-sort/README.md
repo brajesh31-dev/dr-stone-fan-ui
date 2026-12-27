@@ -28,9 +28,9 @@ Open [index.html](index.html) or serve the authorized folder. The deferred [clas
 
 ## Distribution
 
-Proposed strict v0.1.0 contains exact original JS/CSS plus package metadata and software license only. Excludes HTML, artwork, neutral substitutes, examples, fixtures, types and media. Requires compatible authorized host markup; actual publication unverified, public npm submission deferred.
+Verified GitHub original-code v0.1.0 contains exact original JS/CSS plus package metadata and software license only. Excludes HTML, artwork, neutral substitutes, examples, fixtures, types and media. Requires compatible authorized host markup; GitHub package version and release are verified, public npm submission deferred.
 
-Only after actual publication, visibility and authentication are verified:
+With appropriate GitHub Packages authentication, install the verified edition:
 
 ```sh
 npm install @brajesh31-dev/drstone-leaf-sort@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
