@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "component": "calendar-distance",
+  "baselineCommit": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "source": {
+    "entry": "index.html",
+    "script": "calendar-distance.js",
+    "style": "calendar-distance.css",
+    "art": "assets/calendar-distance.webp",
+    "sha256": {
+      "index.html": "d65170e1408435705e8c7026e71da3012f63fe855e3396d7d42f11b90ed9e8e2",
+      "calendar-distance.js": "f8d0a7b1027ac7d3844555cceb0afee01dbfb5a76d6661ea6eb117e407252018",
+      "calendar-distance.css": "7b0332e440a32e3c03d1d037ff47032a0c1dadead52b8e0189ec0fcd39b57402",
+      "assets/calendar-distance.webp": "4af9259d4b7f34efd3a93da137a73f653c0b24e018ea3b5a53bd6ddc8654e8cb"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/drstone-calendar-distance",
+    "version": "0.1.0",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#start",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "start",
+        "type": "date",
+        "value": "2026-12-20"
+      }
+    },
+    {
+      "selector": "#end",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "end",
+        "type": "date",
+        "value": "2026-12-25"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#days",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "days",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#weeks",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "weeks"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "UTC midnight parsing, signed day difference rounded, absolute magnitude with earlier/apart and quotient/remainder in weeks. Blank date shows Choose dates and clears weeks; equal dates zero apart. Only invented date arithmetic, no remote calendar/time-zone service."
+}
