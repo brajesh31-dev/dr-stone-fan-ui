@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/drstone-star-map",
   "version": "0.1.0",
+  "private": true,
   "description": "Connect decorative fictional stars and count distinct lines; prevent duplicate connections and undo.",
   "license": "MIT",
   "files": [
