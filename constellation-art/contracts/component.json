@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "component": "constellation-art",
+  "baselineCommit": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "source": {
+    "entry": "index.html",
+    "script": "constellation-art.js",
+    "style": "constellation-art.css",
+    "art": "assets/constellation-art.webp",
+    "sha256": {
+      "index.html": "6c197ffcd910c697c2a56914e195e768d60cc4bf8e74156520770b8e090dfd4e",
+      "constellation-art.js": "1563646674068a66620c262f389011408269bf324fd37f28d2c625fbe40e402d",
+      "constellation-art.css": "f0ef66815d39fceae0c7cb030ce18e01cda5ab19ab5d0ff496999b281444cbe8",
+      "assets/constellation-art.webp": "3d824ebd6a7cec991761a0dddbcb36fc6573a020bee013f48afb91dfbbb9890a"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/drstone-constellation-art",
+    "version": "0.1.0",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#points",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "points",
+        "type": "range",
+        "min": "4",
+        "max": "16",
+        "value": "8"
+      }
+    },
+    {
+      "selector": "#radius",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "radius",
+        "type": "range",
+        "min": "20",
+        "max": "90",
+        "value": "50"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#art",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "viewbox": "0 0 260 260",
+        "id": "art",
+        "aria-label": "Decorative star motif"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native point count and inner radius rebuild abstract SVG polygon with twice as many vertices as outer points; changing radius preserves count. No actual star locations, observation or navigation data."
+}
