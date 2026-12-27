@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "notebook-sequence",
+  "baselineCommit": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "source": {
+    "entry": "index.html",
+    "script": "notebook-sequence.js",
+    "style": "notebook-sequence.css",
+    "art": "assets/notebook-sequence.webp",
+    "sha256": {
+      "index.html": "2202c1eba5466cfdb1c647e6e4c38fde33c5bdd31f5266cd90757a6f0fd15aeb",
+      "notebook-sequence.js": "e8cc2fdb541b632a7c72a8a388ee821aa7d8e51453bb3db3074251477a661772",
+      "notebook-sequence.css": "f3324fe7076b0e446d987d7800f142e0078bfaac29c722fcbfe495e0de7acbee",
+      "assets/notebook-sequence.webp": "158a58fcf1139ce8e35abdeb3b38414a6788363a191af17f98afa9fd0d6b748b"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/drstone-notebook-sequence",
+    "version": "0.1.0",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#sequence",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "sequence",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#check",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "check"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#sequence",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "sequence",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Fixed four fictional caption labels reorder by adjacent swaps with disabled boundary buttons. Check compares puzzle sequence; result remains stale after later moves until Check. Reset restores original order and clears summary. Word-order game, not scientific procedure."
+}
