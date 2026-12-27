@@ -4,39 +4,39 @@
 
 Open index.html in a browser using a local static server. Each component also works directly from its folder without a network or package dependencies.
 
+![Existing unofficial field notebook cover](art/diary-cover.webp)
+
 ## Components
 
-- [Field Observations](field-observations/): Choose illustrated fictional leaf-shape observation cards, record counts by sample plot, filter the notebook and derive a live count chart. Undo each entry.
-- [Weather Journal](weather-journal/): Record fictional daily weather observations, count categories and remove entries.
-- [Cloud Tally](cloud-tally/): Tally fictional cloud illustration categories and show each count proportion with undo.
-- [Direction Card](direction-card/): Rotate a decorative compass arrow for invented direction observations; record the current directional label.
-- [Rainfall Mock](rainfall-mock/): Enter invented rainfall amounts for four days and calculate their total and average; no real weather or safety guidance.
-- [Daylight Cards](daylight-cards/): Compare two fictional sunrise/sunset times and compute the length of the mock daylight interval.
-- [Temperature Slips](temperature-slips/): Sort invented daily temperature numbers and calculate minimum, maximum and range.
-- [Leaf Sort](leaf-sort/): Classify fictional illustrated leaf shapes by shape or size, filter the collection, and count matches. Not real plant identification.
-- [Paper Ruler](paper-ruler/): Compare two fictional paper-ruler marker positions and calculate their absolute difference.
-- [Stone Colors](stone-colors/): Count fictional illustrated stones by three color groups and display live proportions.
-- [Paper Symmetry](paper-symmetry/): Draw a fictional paper-grid symmetry study with optional horizontal reflection and undo.
-- [Flower Counts](flower-counts/): Record invented flower counts across sample plots, calculate a total and average and undo the last observation.
-- [Pattern Tally](pattern-tally/): Compare repeated fictional leaf shapes in a displayed sample, count each category and reset.
-- [Star Map](star-map/): Connect decorative fictional stars and count distinct lines; prevent duplicate connections and undo.
-- [Moon Cards](moon-cards/): Explore a decorative eight-step moon illustration sequence, select a phase and move forwards or backwards.
-- [Shadow Sketch](shadow-sketch/): Compare three invented drawn shadow lengths, display a bar chart and calculate the longest and shortest samples. No real outdoor measurement guidance.
-- [Star Token Sort](star-token-sort/): Sort fictional decorative star tokens by point count or color and filter a chosen color.
-- [Constellation Art](constellation-art/): Generate a purely decorative symmetrical star motif using adjustable radius and count.
-- [Calendar Distance](calendar-distance/): Compare two fictional field journal dates and calculate elapsed days, including leap years.
-- [Number Cards](number-cards/): Add fictional arithmetic values, calculate sum and mean, and undo the last value.
-- [Observation Notes](observation-notes/): Create fictional field observation notes, list them in order and export a local text copy.
-- [Study Board](study-board/): Move fictional nonhazardous classroom research tasks through planned, drawing and finished stages; undo.
-- [Pattern Tiles](pattern-tiles/): Place decorative shape tiles into a board to match a reference pattern and undo placements.
-- [Animal Pairs](animal-pairs/): Reveal fictional animal silhouette cards to match pairs, hide unmatched cards and restart.
-- [Notebook Sequence](notebook-sequence/): Reorder four fictional observation-caption cards into a notebook sequence and check the result.
+- [Field Observations](field-observations/): Choose illustrated fictional leaf-shape observation cards, record counts by sample plot, filter the notebook and derive a live count chart. Undo each entry. · [Existing illustration](field-observations/assets/field-observations.webp)
+- [Weather Journal](weather-journal/): Record fictional daily weather observations, count categories and remove entries. · [Existing illustration](weather-journal/assets/weather-journal.webp)
+- [Cloud Tally](cloud-tally/): Tally fictional cloud illustration categories and show each count proportion with undo. · [Existing illustration](cloud-tally/assets/cloud-tally.webp)
+- [Direction Card](direction-card/): Rotate a decorative compass arrow for invented direction observations; record the current directional label. · [Existing illustration](direction-card/assets/direction-card.webp)
+- [Rainfall Mock](rainfall-mock/): Enter invented rainfall amounts for four days and calculate their total and average; no real weather or safety guidance. · [Existing illustration](rainfall-mock/assets/rainfall-mock.webp)
+- [Daylight Cards](daylight-cards/): Compare two fictional sunrise/sunset times and compute the length of the mock daylight interval. · [Existing illustration](daylight-cards/assets/daylight-cards.webp)
+- [Temperature Slips](temperature-slips/): Sort invented daily temperature numbers and calculate minimum, maximum and range. · [Existing illustration](temperature-slips/assets/temperature-slips.webp)
+- [Leaf Sort](leaf-sort/): Classify fictional illustrated leaf shapes by shape or size, filter the collection, and count matches. Not real plant identification. · [Existing illustration](leaf-sort/assets/leaf-sort.webp)
+- [Paper Ruler](paper-ruler/): Compare two fictional paper-ruler marker positions and calculate their absolute difference. · [Existing illustration](paper-ruler/assets/paper-ruler.webp)
+- [Stone Colors](stone-colors/): Count fictional illustrated stones by three color groups and display live proportions. · [Existing illustration](stone-colors/assets/stone-colors.webp)
+- [Paper Symmetry](paper-symmetry/): Draw a fictional paper-grid symmetry study with optional horizontal reflection and undo. · [Existing illustration](paper-symmetry/assets/paper-symmetry.webp)
+- [Flower Counts](flower-counts/): Record invented flower counts across sample plots, calculate a total and average and undo the last observation. · [Existing illustration](flower-counts/assets/flower-counts.webp)
+- [Pattern Tally](pattern-tally/): Compare repeated fictional leaf shapes in a displayed sample, count each category and reset. · [Existing illustration](pattern-tally/assets/pattern-tally.webp)
+- [Star Map](star-map/): Connect decorative fictional stars and count distinct lines; prevent duplicate connections and undo. · [Existing illustration](star-map/assets/star-map.webp)
+- [Moon Cards](moon-cards/): Explore a decorative eight-step moon illustration sequence, select a phase and move forwards or backwards. · [Existing illustration](moon-cards/assets/moon-cards.webp)
+- [Shadow Sketch](shadow-sketch/): Compare three invented drawn shadow lengths, display a bar chart and calculate the longest and shortest samples. No real outdoor measurement guidance. · [Existing illustration](shadow-sketch/assets/shadow-sketch.webp)
+- [Star Token Sort](star-token-sort/): Sort fictional decorative star tokens by point count or color and filter a chosen color. · [Existing illustration](star-token-sort/assets/star-token-sort.webp)
+- [Constellation Art](constellation-art/): Generate a purely decorative symmetrical star motif using adjustable radius and count. · [Existing illustration](constellation-art/assets/constellation-art.webp)
+- [Calendar Distance](calendar-distance/): Compare two fictional field journal dates and calculate elapsed days, including leap years. · [Existing illustration](calendar-distance/assets/calendar-distance.webp)
+- [Number Cards](number-cards/): Add fictional arithmetic values, calculate sum and mean, and undo the last value. · [Existing illustration](number-cards/assets/number-cards.webp)
+- [Observation Notes](observation-notes/): Create fictional field observation notes, list them in order and export a local text copy. · [Existing illustration](observation-notes/assets/observation-notes.webp)
+- [Study Board](study-board/): Move fictional nonhazardous classroom research tasks through planned, drawing and finished stages; undo. · [Existing illustration](study-board/assets/study-board.webp)
+- [Pattern Tiles](pattern-tiles/): Place decorative shape tiles into a board to match a reference pattern and undo placements. · [Existing illustration](pattern-tiles/assets/pattern-tiles.webp)
+- [Animal Pairs](animal-pairs/): Reveal fictional animal silhouette cards to match pairs, hide unmatched cards and restart. · [Existing illustration](animal-pairs/assets/animal-pairs.webp)
+- [Notebook Sequence](notebook-sequence/): Reorder four fictional observation-caption cards into a notebook sequence and check the result. · [Existing illustration](notebook-sequence/assets/notebook-sequence.webp)
 
 ## Verification
 
-Run `node tools/verify-all.cjs` with Playwright installed and `bash tools/verify-pack.sh` for clean offline local archive installations. No npm registry publication.
-
-![Existing unofficial field notebook cover](art/diary-cover.webp)
+Run `node tools/verify-all.cjs` with Playwright installed and `bash tools/verify-pack.sh` for clean offline local archive installations. No public-registry availability is asserted; public npm staging remains deferred.
 
 ## Extended usage and integration guide
 
@@ -50,6 +50,7 @@ Run `node tools/verify-all.cjs` with Playwright installed and `bash tools/verify
 - [Verification and current evidence](#verification-and-current-evidence)
 - [Safety, accessibility and privacy boundaries](#safety-accessibility-and-privacy-boundaries)
 - [Distribution status](#distribution-status)
+- [Developer and governance guides](#developer-and-governance-guides)
 - [Troubleshooting](#troubleshooting)
 - [Contribution and rights](#contribution-and-rights)
 
@@ -67,9 +68,9 @@ The collection is an illustrated field notebook of small local UI exercises. A c
 | Local archive verification | 25 component packages and one umbrella |
 | Source manifest version | 0.1.0 |
 | Deployment | [Current illustrated Pages gallery](https://brajesh31-dev.github.io/dr-stone-fan-ui/) |
-| Distribution | Local illustrated archives, no public release or registry package at reviewed baseline |
+| Distribution | 26 illustrated local archives; proposed v0.1.0 strict eligible 24 + umbrella, no new publication asserted |
 
-The reviewed revision is [2615dfc](https://github.com/brajesh31-dev/dr-stone-fan-ui/commit/2615dfca357bfc95d5426bc3943f5e99dce79bc5). Its [Pages workflow](https://github.com/brajesh31-dev/dr-stone-fan-ui/actions/runs/51374105425) passed verification and deployment. [Historical CodeQL Setup run 51499964175](https://github.com/brajesh31-dev/dr-stone-fan-ui/actions/runs/51499964175) succeeded overall but the JavaScript/TypeScript analysis job failed; Actions analysis and Adjust Configuration succeeded. That is a coverage gap, and not a successful JavaScript audit or proof of an actual vulnerability. Use the [security policy](SECURITY.md) for the limits and reporting route. This documentation does not introduce a chapter, package version or release.
+The preserved historical verification revision is [2615dfc](https://github.com/brajesh31-dev/dr-stone-fan-ui/commit/2615dfca357bfc95d5426bc3943f5e99dce79bc5). Its [Pages workflow](https://github.com/brajesh31-dev/dr-stone-fan-ui/actions/runs/51374105425) passed verification and deployment. [Historical CodeQL Setup run 51499964175](https://github.com/brajesh31-dev/dr-stone-fan-ui/actions/runs/51499964175) succeeded overall but the JavaScript/TypeScript analysis job failed; Actions analysis and Adjust Configuration succeeded. That is a coverage gap, and not a successful JavaScript audit or proof of an actual vulnerability. Use the [security policy](SECURITY.md) for the limits and reporting route. The present source audit uses baseline 574d676b876aea3502c8b5fbae70b994b608395d; the historical results belong to the earlier revision. This documentation does not introduce a chapter or claim a new release.
 
 ## Open the working notebook
 
@@ -254,9 +255,46 @@ Local inputs are not shared with a server by the demo. Observation Notes provide
 
 ## Distribution status
 
-The reviewed repository sidebar reports No releases published and No packages published. The release API is empty at the baseline. The existing workflow is a Pages verification/deploy workflow, and the illustrated manifest includes assets. The local npm archive test intentionally verifies the art payload. No distribution license for that fan material follows from the original-code MIT terms, and no published package availability follows from a local install.
+The reviewed baseline had no releases or packages. The 26 original source manifests are to retain their identity/version and be guarded private against accidental registry publication. The source gallery continues to include original illustrated HTML and artwork; historical source archive verifier intentionally checks those assets. It is not the strict candidate gate.
 
-A separate public code-only distribution would require a reviewed package layout with actual asset exclusions, usable code-only entry points, verified contents and authorized registry/release steps. The present root file list also assembles Pages and cannot be treated as a code-only package without checking those deployment obligations. This document does not advertise an unpublished package installation command or release version.
+A separate proposed v0.1.0 strict original-code distribution has 24 eligible controls plus one umbrella. Field Observations is entirely source-only because its CSS directly references a four-part WebP specimen illustration; deletion or replacement of that art reference would change the exact runtime. The other original generic JS/CSS pairs remain eligible subject to exact archive verification. No previous type declarations exist at the baseline; newly authored source documentation/type declarations stay outside the candidate runtime payload.
+
+The proposed 25 identities per destination/scope across GitHub organization, personal npm and organization npm total 75 offline variants if actually built. Public npm staging is deferred. The umbrella candidate identity is @brajesh31-dev/dr-stone-fan-ui@0.1.0; individual candidate identities follow the source manifest namespace @brajesh31-dev/drstone-<slug>. These are proposed names, not availability claims. See [Package inventory](docs/PACKAGES.md).
+
+A strict archive contains audited exact original JS/CSS and approved code-focused documentation, original MIT license and necessary package metadata only. No HTML, source art, neutral substitute art, example pages, named franchise data beyond required identity, audio/media, new source-side types or other protected material. Consumer provides compatible accessible markup and independent lawful presentation. Once a real verified archive exists, install the actual local tarball in a clean consumer:
+
+    npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
+
+The existing code uses document-level native input/click/change and IIFEs; do not import it as a callable function, exported custom element or documented event API. For installed verification, compare script and CSS HTTP paths and actual bytes against audited source, using separate authorized host fixtures only. Keep source and installed test provenance distinct; no source runtime fallback.
+
+    Source directory -> search / category -> same-origin iframe
+                                                    |
+                                       native control inputs
+                                                    |
+                                  local count / list / SVG / CSS
+                                                    |
+                                     text summary and local file
+
+    Strict archive -> installed original JS/CSS
+                                 |
+                       compatible consumer DOM
+                                 |
+                      native interaction assertions
+
+## Developer and governance guides
+
+| Guide | Purpose |
+|---|---|
+| [Architecture](docs/ARCHITECTURE.md) | Local state, independent document boundary, generic DOM integration |
+| [Installation](docs/INSTALLATION.md) | Original source or inspected local candidate, separate consumer markup |
+| [Package inventory](docs/PACKAGES.md) | 24 eligible and one held, strict payload and offline candidate scope |
+| [Testing](docs/TESTING.md) | Source/browser evidence, installed runtime byte provenance and unverified boundaries |
+| [Accessibility](docs/ACCESSIBILITY.md) | Keyboard, focus, labels, summaries, motion and responsive assessment |
+| [Release](docs/RELEASE.md) | Exact-SHA gates, separate deployment/archive/registry verification and deferred npm staging |
+| [Security](SECURITY.md) | Private reports, historical CodeQL coverage gap and safe synthetic reproduction |
+| [Privacy](PRIVACY.md) | Local state and explicit Observation Notes download |
+| [Notice](NOTICE.md) | Original software license and source illustration exclusions |
+| [Support](SUPPORT.md) | Actual reproduction and correct delivery context |
 
 ## Troubleshooting
 
@@ -270,4 +308,4 @@ A separate public code-only distribution would require a reviewed package layout
 
 ## Contribution and rights
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md), [DESIGN.md](DESIGN.md), [SECURITY.md](SECURITY.md) and the root [LICENSE](LICENSE). Submit changes that solve a real problem, preserve original descriptions and rights notices, and validate the actual interaction. This is an unofficial, non-endorsed fan project. MIT applies to original software only; fan artwork and underlying series, character and trademark rights remain separate. Do not copy official frames or substitute unverified material. No new art, real-world scientific procedure or outside data source is required to use these source examples.
+Read [CONTRIBUTING.md](CONTRIBUTING.md), [DESIGN.md](DESIGN.md), [SECURITY.md](SECURITY.md) and the root [LICENSE](LICENSE). Submit changes that solve a real problem, preserve original descriptions and rights notices, and validate the actual interaction. This is an unofficial, non-endorsed fan project. MIT applies to original software only; fan artwork and underlying series, character and trademark rights remain separate. Do not copy official frames or substitute unverified material. No new art, real-world scientific procedure or outside data source is required to use these source examples. See [NOTICE](NOTICE.md), [Privacy](PRIVACY.md), and [Support](SUPPORT.md).
