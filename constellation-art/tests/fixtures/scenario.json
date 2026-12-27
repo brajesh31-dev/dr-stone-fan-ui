@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "component": "constellation-art",
+  "scenario": "Native point count and inner radius rebuild abstract SVG polygon with twice as many vertices as outer points; changing radius preserves count. No actual star locations, observation or navigation data.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "8 POINTS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#points",
+        "value": "12"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 POINTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#radius",
+        "value": "70"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 POINTS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
