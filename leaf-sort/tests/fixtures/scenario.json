@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "leaf-sort",
+  "scenario": "Four fixed invented shape tuples filtered by category then sorted by name or ascending mock size. All preserves sort; never mutates fixed records. Not real plant identification or physical measurement.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 SHAPES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Round"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SHAPES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "size"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#leaves .card:first-child",
+          "expected": "Shape D · Round · 2 units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "All"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 SHAPES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
