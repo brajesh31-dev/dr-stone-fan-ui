@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "component": "field-observations",
+  "scenario": "Choose invented shape button, sample plot, integer count 1–20; Record appends, filter derives visible chart totals and entry count, Undo pops latest global entry even hidden. Invalid count rejected. Round shares may not sum exactly 100. Fixed CSS sprite held source-only; no actual plant identification or field instructions.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 COUNT / 0 ENTRIES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Specimen Heart leaf"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 COUNT / 0 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#record"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 COUNT / 1 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Specimen Fern shape"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 COUNT / 1 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#plot",
+        "value": "Garden B"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 COUNT / 1 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 COUNT / 1 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#record"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 COUNT / 2 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#filter",
+        "value": "Meadow A"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 COUNT / 1 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 COUNT / 1 ENTRIES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
