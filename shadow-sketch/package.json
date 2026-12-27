@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/drstone-shadow-sketch",
   "version": "0.1.0",
+  "private": true,
   "description": "Compare three invented drawn shadow lengths, display a bar chart and calculate the longest and shortest samples. No real outdoor measurement guidance.",
   "license": "MIT",
   "files": [
