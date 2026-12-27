@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/drstone-flower-counts",
   "version": "0.1.0",
+  "private": true,
   "description": "Record invented flower counts across sample plots, calculate a total and average and undo the last observation.",
   "license": "MIT",
   "files": [
