@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/drstone-pattern-tally",
   "version": "0.1.0",
+  "private": true,
   "description": "Compare repeated fictional leaf shapes in a displayed sample, count each category and reset.",
   "license": "MIT",
   "files": [
