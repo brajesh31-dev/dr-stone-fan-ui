@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "component": "pattern-tally",
+  "scenario": "Source-specific Pattern Tally native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "\u25cf 6 \u00b7 \u2665 6"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "12 SAMPLE"
+    },
+    {
+      "kind": "count",
+      "selector": "#sample span",
+      "expected": 12
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "\u25cf 3 \u00b7 \u2665 2"
+        },
+        {
+          "kind": "count",
+          "selector": "#sample span",
+          "expected": 5
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pattern",
+        "value": "b"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "\u25cf 2 \u00b7 \u2665 2 \u00b7 \u25c6 1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "\u25cf 2 \u00b7 \u2665 2 \u00b7 \u25c6 2"
+        }
+      ]
+    }
+  ]
+}
