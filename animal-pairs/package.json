@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/drstone-animal-pairs",
   "version": "0.1.0",
+  "private": true,
   "description": "Reveal fictional animal silhouette cards to match pairs, hide unmatched cards and restart.",
   "license": "MIT",
   "files": [
