@@ -1,0 +1,32 @@
+
+name: Reproducible control bug
+description: Report actual fictional-model or gallery interaction failure.
+title: "[Bug]: "
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Exact chapter and source revision
+      description: Slug, commit SHA or verified archive identity.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Synthetic minimal reproduction
+      description: Input sequence, browser, viewport and expected native state. No real field or personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Observed state and sanitized error
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Reporting boundary
+      options:
+        - label: Fictional inputs only; no secrets, protected artwork or harmful instructions.
+          required: true
