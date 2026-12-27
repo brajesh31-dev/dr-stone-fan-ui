@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "daylight-cards",
+  "scenario": "Two mock native times convert to minutes and subtract on same day. Equal time valid zero. Blank or reversed times set Choose a later sunset and width zero but leave prior margin. No real sunrise/sunset prediction.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#duration",
+      "expected": "11 h 45 min"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rise",
+        "value": "07:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#duration",
+          "expected": "11 h 15 min"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#set",
+        "value": "19:30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#duration",
+          "expected": "12 h 30 min"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#set",
+        "value": "06:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#duration",
+          "expected": "Choose a later sunset"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
