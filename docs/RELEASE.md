@@ -1,7 +1,7 @@
 
 # Release gates and status
 
-The audited source baseline 574d676b876aea3502c8b5fbae70b994b608395d has 25 controls and 26 artwork files, with no previous release reported. Source manifest version is 0.1.0, not a public package version. The new proposed strict candidate v0.1.0 is separate from illustrated archives. Source manifests are private guards, retaining existing name/version and source content.
+The audited source baseline 574d676b876aea3502c8b5fbae70b994b608395d has 25 controls and 26 artwork files, with no previous release reported. Source manifest version is 0.1.0, not a public package version. The verified strict GitHub preview v0.1.0 is separate from illustrated archives. Source manifests are private guards, retaining existing name/version and source content.
 
 ## Candidate preflight
 
@@ -28,6 +28,10 @@ Historical Pages run 51374105425 passed its earlier verification/deployment. His
 
 ## Publication boundary
 
-Offline prep is reversible and not publication. Public npm staging remains deferred; never submit beyond approved limits or bypass normal platform owner verification/2FA. Do not publish private source manifests. Any separately authorized GitHub release/package action must match the exact approved SHA, names, version, archive digests, scope, billing and visibility. GitHub-generated source archives may include existing public source art; distinguish explicit strict code-only assets. Verify each actual package and release individually after action, without assuming successful job establishes visibility. Do not overwrite versions, retry uncertain results blindly, switch providers/credentials or weaken tests. Stop and reconcile actual state if a release or registry operation fails. No new publication claimed in this guide.
+Offline prep is reversible and not publication. Public npm staging remains deferred; never submit beyond approved limits or bypass normal platform owner verification/2FA. Do not publish private source manifests. Any separately authorized GitHub release/package action must match the exact approved SHA, names, version, archive digests, scope, billing and visibility. GitHub-generated source archives may include existing public source art; distinguish explicit strict code-only assets. Verify each actual package and release individually after action, without assuming successful job establishes visibility. Do not overwrite versions, retry uncertain results blindly, switch providers/credentials or weaken tests. Stop and reconcile actual state if a release or registry operation fails. GitHub-only publication verified for the edition recorded below.
 
 Report exact verified checks, run links, target SHA, package/release name, version and digest, Pages status, source-only hold and unresolved checks. See [Package inventory](PACKAGES.md), [Testing](TESTING.md) and [Security](../SECURITY.md).
+
+## Completed v0.1.0 publication record
+
+25 public GitHub package versions and named prereleases, and all 75 exact attachments, verified against source commit `d9733636ab23546312311e6b5db48fccd1326f2a`. See the [verified inventory](STAGING-INVENTORY.md).
