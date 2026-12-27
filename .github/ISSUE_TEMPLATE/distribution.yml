@@ -1,0 +1,28 @@
+
+name: Candidate archive or installed code issue
+description: Report actual path, export or installed runtime problem.
+title: "[Distribution]: "
+body:
+  - type: input
+    id: identity
+    attributes:
+      label: Scope, package name, version, source SHA and archive digest
+      description: Indicate actual local or verified registry identity, individual or umbrella.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Installed paths and synthetic reproduction
+      description: Actual JS/CSS response paths and byte evidence, compatible host fixture, expected and observed state.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Boundaries
+      options:
+        - label: No secrets, real records, protected art or harmful instructions.
+          required: true
+        - label: I distinguished local archive readiness from registry availability.
+          required: true
