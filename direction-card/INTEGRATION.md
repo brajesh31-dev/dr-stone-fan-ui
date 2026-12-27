@@ -1,0 +1,20 @@
+# Integrating Direction Card
+
+Proposed strict v0.1.0 contains exact original JS/CSS plus package metadata and software license only. Excludes HTML, artwork, neutral substitutes, examples, fixtures, types and media. Requires compatible authorized host markup; actual publication unverified, public npm submission deferred.
+
+Only after actual publication, visibility and authentication are verified:
+
+```sh
+npm install @brajesh31-dev/drstone-direction-card@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+Use the [source markup](index.html) contract in a dedicated page or isolated iframe. Preserve unique IDs and load [stylesheet](direction-card.css) and deferred [classic script](direction-card.js) once. The document-wide selector scope is not a multi-instance custom element. Do not package source illustration or infer runtime exports.
+
+| Selector | Native element | Markup values |
+|---|---|---|
+| `#angle` | `HTMLInputElement` | type=range, min=0, max=359, value=0 |
+| `#record` | `HTMLButtonElement` |  |
+
+Angle changes decorative SVG arrow and fictional nearest eight-way label by rounded index. Record appends current text; duplicates allowed, no undo/export. No real compass, navigation or magnetic data.
+
+Host persistence or additional logic is outside this local demo. [API](API.md) · [Data contract](DATA-CONTRACT.md)
