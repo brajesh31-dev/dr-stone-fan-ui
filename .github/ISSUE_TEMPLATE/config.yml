@@ -1,0 +1,9 @@
+
+blank_issues_enabled: false
+contact_links:
+  - name: Security and private reporting
+    url: https://github.com/brajesh31-dev/dr-stone-fan-ui/blob/main/SECURITY.md
+    about: Follow responsible vulnerability reporting guidance.
+  - name: Support
+    url: https://github.com/brajesh31-dev/dr-stone-fan-ui/blob/main/SUPPORT.md
+    about: Check standalone source and strict candidate boundaries.
