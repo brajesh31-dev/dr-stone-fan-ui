@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/drstone-direction-card",
   "version": "0.1.0",
+  "private": true,
   "description": "Rotate a decorative compass arrow for invented direction observations; record the current directional label.",
   "license": "MIT",
   "files": [
