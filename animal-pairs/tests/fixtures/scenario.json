@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "component": "animal-pairs",
+  "scenario": "Fixed eight symbol cards; matching second reveal commits a pair, mismatch disables all until Hide clears unmatched reveals. Hide works on single reveal too; Restart clears all, fixed deck unchanged.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 MATCHED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Animal card 1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 MATCHED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Animal card 6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 MATCHED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 MATCHED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
