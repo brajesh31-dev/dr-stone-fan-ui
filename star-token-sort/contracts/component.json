@@ -1,0 +1,69 @@
+{
+  "component": "star-token-sort",
+  "baseline": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "package": "@brajesh31-dev/drstone-star-token-sort",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "color": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All",
+          "label": "All"
+        },
+        {
+          "value": "Gold",
+          "label": "Gold"
+        },
+        {
+          "value": "Blue",
+          "label": "Blue"
+        }
+      ]
+    },
+    "sort": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "name",
+          "label": "Name"
+        },
+        {
+          "value": "points",
+          "label": "Point count"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "tokens": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "color": "change: filter fixed color",
+    "sort": "change: name or numeric point sort"
+  },
+  "runtime": "star-token-sort.js",
+  "illustration": "assets/star-token-sort.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
