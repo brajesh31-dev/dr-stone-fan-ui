@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "component": "daylight-cards",
+  "baselineCommit": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "source": {
+    "entry": "index.html",
+    "script": "daylight-cards.js",
+    "style": "daylight-cards.css",
+    "art": "assets/daylight-cards.webp",
+    "sha256": {
+      "index.html": "6eb64f2532b1dc17f2a08d09162d8bac4feba918f0c405058fbffd6dd480ff9f",
+      "daylight-cards.js": "8c73d7cd599689289bc852949a86bca04b528634d7b556161b070810ade63b80",
+      "daylight-cards.css": "e6c0a424edbaf2e77838d2b3a4423289140b0707898e86d404888c278ea8ef99",
+      "assets/daylight-cards.webp": "4e285b0e1ef0d9d52bb3325544650dcdb00a2354359b0c10114a094d7e82fbf1"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/drstone-daylight-cards",
+    "version": "0.1.0",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#rise",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "rise",
+        "type": "time",
+        "value": "06:30"
+      }
+    },
+    {
+      "selector": "#set",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "set",
+        "type": "time",
+        "value": "18:15"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#duration",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "duration",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#light",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "light"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Two mock native times convert to minutes and subtract on same day. Equal time valid zero. Blank or reversed times set Choose a later sunset and width zero but leave prior margin. No real sunrise/sunset prediction."
+}
