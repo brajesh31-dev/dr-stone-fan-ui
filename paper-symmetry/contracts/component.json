@@ -1,0 +1,72 @@
+{
+  "component": "paper-symmetry",
+  "baseline": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "package": "@brajesh31-dev/drstone-paper-symmetry",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "shade": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#587951",
+          "label": "Moss"
+        },
+        {
+          "value": "#a65c41",
+          "label": "Terracotta"
+        },
+        {
+          "value": "#c4a467",
+          "label": "Ochre"
+        }
+      ]
+    },
+    "mirror": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox",
+        "checked": null
+      }
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "clear": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "paper": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "shade": "read selected color on square click",
+    "mirror": "read checked on later square click",
+    "undo": "click: pop color snapshot",
+    "clear": "click: push snapshot and clear color array"
+  },
+  "runtime": "paper-symmetry.js",
+  "illustration": "assets/paper-symmetry.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
