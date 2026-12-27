@@ -1,0 +1,61 @@
+{
+  "component": "temperature-slips",
+  "baseline": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "package": "@brajesh31-dev/drstone-temperature-slips",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "reading": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "-20",
+        "max": "50",
+        "value": "18"
+      }
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "slips": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "range": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "reading": "read numeric toy field on Add",
+    "add": "click: append finite bounded toy number",
+    "undo": "click: remove latest insertion"
+  },
+  "runtime": "temperature-slips.js",
+  "illustration": "assets/temperature-slips.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
