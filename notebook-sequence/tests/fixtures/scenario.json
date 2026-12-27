@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "component": "notebook-sequence",
+  "scenario": "Fixed four fictional caption labels reorder by adjacent swaps with disabled boundary buttons. Check compares puzzle sequence; result remains stale after later moves until Check. Reset restores original order and clears summary. Word-order game, not scientific procedure.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": ""
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TRY AGAIN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Up Observe"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TRY AGAIN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Up Count"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TRY AGAIN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CORRECT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": ""
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
