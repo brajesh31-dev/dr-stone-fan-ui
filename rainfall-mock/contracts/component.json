@@ -1,0 +1,81 @@
+{
+  "component": "rainfall-mock",
+  "baseline": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "package": "@brajesh31-dev/drstone-rainfall-mock",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "a": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "20",
+        "value": "5"
+      }
+    },
+    "b": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "20",
+        "value": "8"
+      }
+    },
+    "c": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "20",
+        "value": "3"
+      }
+    },
+    "d": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "20",
+        "value": "4"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "bars": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "total": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "a": "input: slot 1",
+    "b": "input: slot 2",
+    "c": "input: slot 3",
+    "d": "input: slot 4"
+  },
+  "runtime": "rainfall-mock.js",
+  "illustration": "assets/rainfall-mock.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
