@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "moon-cards",
+  "scenario": "Eight fixed illustration labels/icons. Select uses numeric index zero through seven; Previous/Next wrap and synchronize select, icon, label and one-based summary. No actual astronomy, date/location calculation or prediction.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#phase",
+      "expected": "New"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#prev"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#phase",
+          "expected": "Waning crescent"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#phase",
+          "expected": "New"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#select",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#phase",
+          "expected": "Full"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#phase",
+          "expected": "Waning gibbous"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
