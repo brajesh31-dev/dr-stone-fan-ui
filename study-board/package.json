@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/drstone-study-board",
   "version": "0.1.0",
+  "private": true,
   "description": "Move fictional nonhazardous classroom research tasks through planned, drawing and finished stages; undo.",
   "license": "MIT",
   "files": [
