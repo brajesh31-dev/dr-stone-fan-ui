@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "component": "study-board",
+  "scenario": "Source-specific Study Board native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "1/4 FINISHED"
+    },
+    {
+      "kind": "count",
+      "selector": "#board .column",
+      "expected": 3
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#board .column:first-child button:first-of-type"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 FINISHED"
+        },
+        {
+          "kind": "count",
+          "selector": "#board .column:nth-child(2) button",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#board .column:nth-child(2) button:first-of-type"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/4 FINISHED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 FINISHED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 FINISHED"
+        },
+        {
+          "kind": "count",
+          "selector": "#board .column:first-child button",
+          "expected": 2
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}
