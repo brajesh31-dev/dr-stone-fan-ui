@@ -1,0 +1,66 @@
+{
+  "component": "pattern-tally",
+  "baseline": "574d676b876aea3502c8b5fbae70b994b608395d",
+  "package": "@brajesh31-dev/drstone-pattern-tally",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "size": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "4",
+        "max": "24",
+        "value": "12"
+      }
+    },
+    "pattern": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "a",
+          "label": "Two shapes"
+        },
+        {
+          "value": "b",
+          "label": "Three shapes"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sample": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "result": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "size": "input: set sample size",
+    "pattern": "input: select a or b deterministic cycle"
+  },
+  "runtime": "pattern-tally.js",
+  "illustration": "assets/pattern-tally.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
