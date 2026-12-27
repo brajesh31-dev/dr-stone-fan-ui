@@ -1,0 +1,24 @@
+
+name: Accessibility barrier
+description: Report a keyboard or assistive-technology interaction problem.
+title: "[Accessibility]: "
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter and exact revision
+    validations:
+      required: true
+  - type: textarea
+    id: interaction
+    attributes:
+      label: Focus, keyboard or announcement problem
+      description: Reproduction and expected versus observed behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Browser, assistive technology, viewport/zoom, motion preference
+    validations:
+      required: true
